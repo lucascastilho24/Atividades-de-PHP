@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,9 @@
 </head>
 <body>
     <?php
-    phpinfo();
+    echo "Olá, mundo!";
+    echo "<br>";
+    echo "Num deu D:";
     ?>
 </body>
 </html>
